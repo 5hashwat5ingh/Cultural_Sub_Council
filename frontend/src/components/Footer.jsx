@@ -199,15 +199,30 @@ export default function Footer() {
       Cultural Sub Council
     </p>
 
-    <p
+     <a
+      href="tel:+919711039917"
       className="
-        mt-2 text-[9px] uppercase
-        tracking-[0.12em] leading-relaxed
-        text-[#D9B86C]/60
+        group mt-2 flex items-center gap-2
+        whitespace-nowrap text-[9px] uppercase
+        tracking-[0.12em] text-[#D9B86C]
+        transition-colors duration-300
+        hover:text-[#F7EBD0]
       "
     >
-      Contact number to be added
-    </p>
+      <Phone size={13} strokeWidth={1.5} />
+
+      <span>+91 97110 39917</span>
+
+      <ArrowUpRight
+        size={11}
+        strokeWidth={1.5}
+        className="
+          shrink-0 transition-transform duration-300
+          group-hover:translate-x-1
+          group-hover:-translate-y-1
+        "
+      />
+    </a>
   </div>
 </div>
               </div>
