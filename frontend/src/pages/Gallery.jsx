@@ -370,41 +370,7 @@ export default function Gallery() {
           CATEGORY FILTER
       ===================================================== */}
 
-      <section
-        className="sticky top-0 z-[60] w-full border-y
-        border-[#7A1B2F]/15 bg-[#DCD3A4]/95 backdrop-blur-xl"
-      >
-        <div
-          className="mx-auto flex max-w-[1500px] gap-2 overflow-x-auto
-          px-5 py-4 sm:px-10 lg:px-20
-          [&::-webkit-scrollbar]:hidden"
-        >
-          {galleryCategories.map((category) => {
-            const isActive = activeCategory === category;
-
-            return (
-              <button
-                key={category}
-                type="button"
-                onClick={() => setActiveCategory(category)}
-                aria-pressed={isActive}
-                className={`
-                  whitespace-nowrap rounded-full border px-5 py-2.5
-                  text-[9px] uppercase tracking-[0.2em]
-                  transition-colors duration-200
-                  ${
-                    isActive
-                      ? "border-[#7A1B2F] bg-[#7A1B2F] text-[#F7EBD0]"
-                      : "border-[#7A1B2F]/25 bg-transparent text-[#3A0D18]/70 hover:border-[#7A1B2F] hover:bg-[#7A1B2F]/10 hover:text-[#7A1B2F]"
-                  }
-                `}
-              >
-                {category}
-              </button>
-            );
-          })}
-        </div>
-      </section>
+      
 
       {/* =====================================================
           MASONRY GALLERY

@@ -1,20 +1,3 @@
-// ============================================================
-// CULTURAL SUB COUNCIL
-// CLUB DATA
-// ============================================================
-//
-// Used by:
-// src/pages/clubs/ClubPage.jsx
-//
-// Routes:
-// /clubs/dance
-// /clubs/dramatics
-// /clubs/music
-// /clubs/fine-arts
-// /clubs/technical-design
-// ============================================================
-
-
 export const clubsData = {
 
   // ==========================================================
@@ -153,7 +136,7 @@ export const clubsData = {
       {
         name: "Dr. Neha Mishra",
 
-        designation: "Faculty Coordinator",
+        designation: "Faculty In-Charge, Dance Club",
 
         image:
           "https://res.cloudinary.com/yh0rqnnu/image/upload/v1791349519/Dance_club_2.jpg",
@@ -302,7 +285,7 @@ export const clubsData = {
       {
         name: "Dr. Anu Raj",
 
-        designation: "Faculty Coordinator",
+        designation: "Faculty In-Charge, Dramatics Club",
 
         image:
           "https://res.cloudinary.com/yh0rqnnu/image/upload/v1791273766/Drama_club_2.jpg",

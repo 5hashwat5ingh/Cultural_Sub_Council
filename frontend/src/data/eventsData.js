@@ -11,7 +11,7 @@ export const eventsData = {
       eyebrow: "Cultural Sub Council",
       eventNumber: "Event 01",
       title: "HEATS",
-      year: "'25",
+      
       image:
         "https://res.cloudinary.com/yh0rqnnu/image/upload/v1791239257/WhatsApp_Image_2026-10-06_at_3.53.31_AM.png",
       description:
@@ -34,7 +34,7 @@ export const eventsData = {
         "Dramatics",
         "Music",
         "Fine Arts",
-        "Photography",
+        "Technical & Photography",
       ],
 
       stats: [
@@ -89,7 +89,6 @@ export const eventsData = {
     gallery: {
       label: "The Archive",
       title: "HEATS",
-      year: "'25",
       description:
         "Moments from a celebration shaped by creativity, collaboration and student expression.",
 
@@ -122,7 +121,7 @@ export const eventsData = {
     },
 
     closing: {
-      label: "HEATS '25",
+      label: "HEATS",
       title: "A beginning",
       accent: "worth remembering.",
       description:
@@ -142,11 +141,9 @@ export const eventsData = {
       eyebrow: "Cultural Sub Council",
       eventNumber: "Event 03",
       title: "ABHYUDAYA",
-      year: "'25",
       image:
         "https://res.cloudinary.com/yh0rqnnu/image/upload/v1791309133/Abhyudaya.jpg",
       meta: "Cultural Celebration",
-      date: "December 27 — 28, 2025",
       description:
         "A celebration of creativity, expression and the cultural spirit of the student community — bringing together performances, artists and voices on one stage.",
     },
@@ -157,22 +154,59 @@ export const eventsData = {
       accent: "of expression.",
 
       paragraphs: [
-        "ABHYUDAYA '25 is a cultural platform created to bring students together through performance, creativity and artistic expression. It provides a space where students can discover their talents, collaborate with one another and share their work with the wider university community.",
+        "ABHYUDAYA is a cultural platform created to bring students together through performance, creativity and artistic expression. It provides a space where students can discover their talents, collaborate with one another and share their work with the wider university community.",
       ],
 
       domains: [
-        "Dance",
-        "Dramatics",
-        "Music",
-        "Fine Arts",
-        "Photography",
+  "Boogie Thrills",
+  "Raider Zone",
+  "Double Trouble",
+  "Street Sync",
+  "Spielberg",
+  "Tarantino",
+  "Nukkad Natak",
+  "Gracing Gestures",
+  "Improvmania",
+  "Curtain Chaos",
+  "Raga",
+  "Mel-Jol",
+  "Bandish",
+  "Proelium",
+  "Rapक्षेत्र",
+  "Goonj",
+  "Literati",
+  "Farmayie Huzur",
+  "Scribbles",
+  "Archiving Emotions",
+  "Junk Art",
+  "Lively Facets",
+  "Graffiti",
+  "Sketching",
+  "Art Gallery",
+  "Brush Hour",
+  "Splash",
+  "Impressions",
+  "Glare the Earthenware",
+  "Hair Styling",
+  "Glittering Hands",
+  "Totebag Painting",
+  "Clay Modelling",
+  "Rising Star",
+  "Chhote Ustaad",
+  "Quiz",
+  "Hermosa",
+  "Feder Fete",
+  "Director’s Cut",
+  "House of Commons",
+  "Photoholic",
+
       ],
 
       stats: [
-        ["2", "Days"],
-        ["5", "Domains"],
-        ["2025", "Edition"],
-        ["CULTURE", "At the heart"],
+        ["3", "Days"],
+        ["40+", "Competitions"],
+        ["2026", "Edition"],
+        ["4L+", "Prize Pool"],
       ],
     },
 
@@ -220,7 +254,6 @@ export const eventsData = {
     gallery: {
       label: "The Archive",
       title: "ABHYUDAYA",
-      year: "'25",
       description:
         "Moments from a celebration shaped by creativity, collaboration and student expression.",
 
@@ -253,7 +286,7 @@ export const eventsData = {
     },
 
     closing: {
-      label: "ABHYUDAYA '25",
+      label: "ABHYUDAYA",
       title: "A celebration",
       accent: "worth remembering.",
       description:
@@ -274,7 +307,6 @@ export const eventsData = {
       eventNumber: "Event 03",
       title: "PINTURA",
       secondLine: "DE PILARES.",
-      year: "'25",
       image:
         "https://res.cloudinary.com/yh0rqnnu/image/upload/v1791240149/Untitled_design_6.png",
       description:
@@ -301,7 +333,7 @@ export const eventsData = {
       ],
 
       stats: [
-        ["2", "Days"],
+        ["1", "Days"],
         ["35+", "Pillars"],
         ["2025", "Edition"],
         ["50+", "Pièce de résistance"],
@@ -351,8 +383,7 @@ export const eventsData = {
 
     gallery: {
       label: "The Archive",
-      title: "PINTURA",
-      year: "'25",
+      title: "PDP Gallery",
       description:
         "Moments from a celebration shaped by creativity, collaboration and student expression.",
 
@@ -385,7 +416,7 @@ export const eventsData = {
     },
 
     closing: {
-      label: "PINTURA '25",
+      label: "PINTURA DE PILARES",
       title: "A celebration",
       accent: "worth remembering.",
       description:

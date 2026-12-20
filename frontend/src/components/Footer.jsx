@@ -59,9 +59,7 @@ export default function Footer() {
         lg:py-8
       "
     >
-      {/* =====================================================
-          BACKGROUND GLOW
-      ===================================================== */}
+      {/* BACKGROUND GLOW */}
 
       <div
         className="
@@ -91,25 +89,24 @@ export default function Footer() {
         "
       />
 
-      {/* =====================================================
-          MAIN FOOTER CONTENT
-      ===================================================== */}
+      {/* MAIN FOOTER CONTENT */}
 
       <div className="relative z-10 mx-auto max-w-7xl">
         <div
           className="
             grid
             grid-cols-1
-            gap-6
-            lg:grid-cols-[1fr_1.2fr_0.7fr]
-            lg:gap-8
+            gap-7
+            lg:grid-cols-[1.8fr_1.2fr_0.55fr]
+            lg:gap-7
           "
         >
           {/* =================================================
-              LEFT — CULTURAL SUB COUNCIL + SECRETARY
+              LEFT — CONTACT DETAILS
           ================================================= */}
 
-          <div className="max-w-xl">
+          <div className="w-full min-w-0">
+
             {/* LABEL */}
 
             <div className="mb-3 flex items-center gap-3">
@@ -135,94 +132,169 @@ export default function Footer() {
               </span>
             </div>
 
-            {/* =================================================
-                SECRETARY DETAILS
-            ================================================= */}
+            {/* FACULTY ADVISOR + SECRETARY */}
 
             <div
               className="
                 mt-5
-                border-l
-                border-[#C6A15B]/40
-                pl-4
+                grid
+                grid-cols-2
+                gap-3
+                sm:gap-5
               "
             >
-              <p
+              {/* FACULTY ADVISOR */}
+
+              <div
                 className="
-                  text-[8px]
-                  font-medium
-                  uppercase
-                  tracking-[0.3em]
-                  text-[#C6A15B]/70
+                  min-w-0
+                  border-l
+                  border-[#C6A15B]/40
+                  pl-2
+                  sm:pl-3
                 "
               >
-                Secretary
-              </p>
-
-              <h3
-                className="
-                  mt-1
-                  text-base
-                  font-medium
-                  text-[#F7EBD0]
-                  sm:text-lg
-                "
-              >
-                Vaibhav Singh
-              </h3>
-
-              <p
-                className="
-                  mt-1
-                  text-[10px]
-                  uppercase
-                  tracking-[0.15em]
-                  text-[#D8C7AA]/55
-                "
-              >
-                Cultural Sub Council
-              </p>
-
-
-              {/* SECRETARY PHONE */}
-
-              <a
-                href="tel:+916306562892"
-                className="
-                  group
-                  mt-2
-                  flex
-                  items-center
-                  gap-2
-                  text-[9px]
-                  uppercase
-                  tracking-[0.15em]
-                  text-[#D9B86C]
-                  transition-colors
-                  duration-300
-                  hover:text-[#F7EBD0]
-                "
-              >
-                <Phone
-                  size={13}
-                  strokeWidth={1.5}
-                />
-
-                <span>
-                  +91 63065 62892
-                </span>
-
-                <ArrowUpRight
-                  size={11}
-                  strokeWidth={1.5}
+                <p
                   className="
-                    transition-transform
-                    duration-300
-                    group-hover:translate-x-1
-                    group-hover:-translate-y-1
+                    text-[8px]
+                    font-medium
+                    uppercase
+                    tracking-[0.3em]
+                    text-[#C6A15B]/70
                   "
-                />
-              </a>
+                >
+                  Faculty Advisor
+                </p>
+
+                {/* PHOTO + NAME */}
+
+                <div className="mt-3 flex w-full items-center gap-2">
+  <img
+    src="https://res.cloudinary.com/yh0rqnnu/image/upload/v1791037649/WhatsApp_Image_2026-10-03_at_2.04.49_PM.jpg"
+    alt="Dr. Meenakshi Choudhary"
+    className="
+      h-16 w-13 min-w-16 shrink-0
+      rounded-full border border-[#C6A15B]/40
+      object-cover
+    "
+  />
+
+  <div className="flex min-w-0 flex-col">
+    <h3
+      className="
+        whitespace-nowrap
+        text-sm font-medium leading-snug
+        text-[#F7EBD0] sm:text-base
+      "
+    >
+      Dr. Meenakshi Choudhary
+    </h3>
+
+    <p
+      className="
+        mt-2 text-[10px] uppercase
+        tracking-[0.15em] text-[#D8C7AA]/55
+      "
+    >
+      Cultural Sub Council
+    </p>
+
+    <p
+      className="
+        mt-2 text-[9px] uppercase
+        tracking-[0.12em] leading-relaxed
+        text-[#D9B86C]/60
+      "
+    >
+      Contact number to be added
+    </p>
+  </div>
+</div>
+              </div>
+
+              {/* SECRETARY */}
+
+              <div
+                className="
+                  min-w-0
+                  border-l
+                  border-[#C6A15B]/40
+                  pl-2
+                  sm:pl-3
+                "
+              >
+                <p
+                  className="
+                    text-[8px]
+                    font-medium
+                    uppercase
+                    tracking-[0.3em]
+                    text-[#C6A15B]/70
+                  "
+                >
+                  Cultural Secretary
+                </p>
+
+                {/* PHOTO + NAME */}
+
+               <div className="mt-3 flex w-full items-center gap-2">
+  <img
+    src="https://res.cloudinary.com/ttlzk1ac/image/upload/v1791290714/vaibhav_sir.jpg"
+    alt="Vaibhav Singh"
+    className="
+      h-16 w-13 min-w-16 shrink-0
+      rounded-full border border-[#C6A15B]/40
+      object-cover
+    "
+  />
+
+  <div className="flex min-w-0 flex-col">
+    <h3
+      className="
+        whitespace-nowrap
+        text-sm font-medium leading-snug
+        text-[#F7EBD0] sm:text-base
+      "
+    >
+      Vaibhav Singh
+    </h3>
+
+    <p
+      className="
+        mt-2 text-[10px] uppercase
+        tracking-[0.15em] text-[#D8C7AA]/55
+      "
+    >
+      Cultural Sub Council
+    </p>
+
+    <a
+      href="tel:+916306562892"
+      className="
+        group mt-2 flex items-center gap-2
+        whitespace-nowrap text-[9px] uppercase
+        tracking-[0.12em] text-[#D9B86C]
+        transition-colors duration-300
+        hover:text-[#F7EBD0]
+      "
+    >
+      <Phone size={13} strokeWidth={1.5} />
+
+      <span>+91 63065 62892</span>
+
+      <ArrowUpRight
+        size={11}
+        strokeWidth={1.5}
+        className="
+          shrink-0 transition-transform duration-300
+          group-hover:translate-x-1
+          group-hover:-translate-y-1
+        "
+      />
+    </a>
+  </div>
+</div>
+              </div>
             </div>
 
             {/* MAIN CSC EMAIL */}
@@ -231,7 +303,7 @@ export default function Footer() {
               href="mailto:csc@mmmut.ac.in"
               className="
                 group
-                mt-4
+                mt-5
                 inline-flex
                 items-center
                 gap-2
@@ -244,14 +316,9 @@ export default function Footer() {
                 hover:text-[#F7EBD0]
               "
             >
-              <Mail
-                size={14}
-                strokeWidth={1.5}
-              />
+              <Mail size={14} strokeWidth={1.5} />
 
-              <span>
-                csc@mmmut.ac.in
-              </span>
+              <span>csc@mmmut.ac.in</span>
 
               <ArrowUpRight
                 size={12}
@@ -270,7 +337,8 @@ export default function Footer() {
               CENTER — LOCATION MAP
           ================================================= */}
 
-          <div className="w-full">
+          <div className="w-full min-w-0">
+
             {/* MAP HEADING */}
 
             <div className="mb-2 flex items-center gap-3">
@@ -326,8 +394,6 @@ export default function Footer() {
                 referrerPolicy="no-referrer-when-downgrade"
               />
 
-              {/* MAP BORDER */}
-
               <div
                 className="
                   pointer-events-none
@@ -343,14 +409,7 @@ export default function Footer() {
 
             {/* LOCATION */}
 
-            <div
-              className="
-                mt-2
-                flex
-                items-start
-                gap-2
-              "
-            >
+            <div className="mt-2 flex items-start gap-2">
               <MapPin
                 size={13}
                 strokeWidth={1.5}
@@ -386,15 +445,15 @@ export default function Footer() {
               gap-5
               sm:flex-row
               sm:items-start
+              lg:items-end
+              lg:text-right
               lg:flex-col
               lg:gap-6
             "
           >
-            {/* =================================================
-                EXPLORE
-            ================================================= */}
+            {/* EXPLORE */}
 
-            <div>
+            <div className="lg:w-full">
               <p
                 className="
                   mb-2
@@ -479,11 +538,9 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* =================================================
-                SOCIAL MEDIA
-            ================================================= */}
+            {/* SOCIAL MEDIA */}
 
-            <div>
+            <div className="lg:w-full">
               <p
                 className="
                   mb-2
@@ -496,7 +553,14 @@ export default function Footer() {
                 Follow Us
               </p>
 
-              <div className="flex items-center gap-2">
+              <div
+                className="
+                  flex
+                  items-center
+                  gap-2
+                  lg:justify-end
+                "
+              >
                 {socialLinks.map((social) => {
                   const Icon = social.icon;
 

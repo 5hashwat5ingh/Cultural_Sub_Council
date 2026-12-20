@@ -20,7 +20,7 @@ const events = [
   },
   {
     number: "01",
-    title: "HEATS '25",
+    title: "HEATS",
     subtitle: "A STAGE FOR EVERY FRESHER",
     description:
       "Heats is a vibrant cultural event where freshers get the opportunity to step into the spotlight, showcase their talents, express their creativity, and begin their college journey with confidence.",

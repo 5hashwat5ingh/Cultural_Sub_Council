@@ -255,40 +255,36 @@ export default function EventTemplate({ event }) {
 
             {/* RIGHT — STATS */}
 
-            <motion.div
-              initial="hidden"
-              whileInView="visible"
-              viewport={{
-                once: true,
-                margin: "-100px",
-              }}
-              variants={stagger}
-              className="grid grid-cols-2 gap-3 self-center"
-            >
-              {event.about.stats.map(([value, label], index) => (
-                <motion.div
-                  key={label}
-                  variants={fadeUp}
-                  className="group flex min-h-[145px] flex-col items-center justify-center border border-[#7A1B2F]/10 bg-[#DCD3A4]/30 p-5 text-center transition-all duration-500 hover:-translate-y-1 hover:border-[#C6A15B]/60 hover:bg-[#DCD3A4]/50"
-                >
-                  <span
-                    className={`font-semibold tracking-[-0.05em] text-[#2B0A12] ${
-                      index === event.about.stats.length - 1
-                        ? "text-2xl sm:text-3xl"
-                        : "text-4xl sm:text-5xl"
-                    }`}
-                  >
-                    {value}
-                  </span>
+           {/* RIGHT — STATS */}
 
-                  <span className="mt-2 text-[9px] uppercase tracking-[0.25em] text-[#7A1B2F]/70">
-                    {label}
-                  </span>
+<motion.div
+  initial="hidden"
+  whileInView="visible"
+  viewport={{
+    once: true,
+    margin: "-100px",
+  }}
+  variants={stagger}
+  className="grid grid-cols-2 gap-3 self-center"
+>
+  {event.about.stats.map(([value, label], index) => (
+    <motion.div
+      key={`${label}-${index}`}
+      variants={fadeUp}
+      className="group flex min-h-[145px] flex-col items-center justify-center border border-[#7A1B2F]/10 bg-[#DCD3A4]/30 p-5 text-center transition-all duration-500 hover:-translate-y-1 hover:border-[#C6A15B]/60 hover:bg-[#DCD3A4]/50"
+    >
+      <span className="text-4xl font-semibold tracking-[-0.05em] text-[#2B0A12] sm:text-5xl">
+        {value}
+      </span>
 
-                  <div className="mt-4 h-px w-8 bg-[#C6A15B] transition-all duration-500 group-hover:w-14" />
-                </motion.div>
-              ))}
-            </motion.div>
+      <span className="mt-2 text-[9px] uppercase tracking-[0.25em] text-[#7A1B2F]/70">
+        {label}
+      </span>
+
+      <div className="mt-4 h-px w-8 bg-[#C6A15B] transition-all duration-500 group-hover:w-14" />
+    </motion.div>
+  ))}
+</motion.div>
           </div>
         </div>
       </section>
