@@ -183,7 +183,7 @@ export default function LineTextReveal({
           >
             <div className="relative aspect-[4/5] overflow-hidden rounded-[24px] border border-[#7A1B2F]/15 bg-[#F5EFD0] p-1">
               <img
-                src="https://res.cloudinary.com/yh0rqnnu/image/upload/v1791236689/WhatsApp_Image_2026-10-06_at_2.17.46_AM.jpg"
+                src="https://res.cloudinary.com/n42op3q5/image/upload/f_auto,q_auto/WhatsApp_Image_2026-12-21_at_2.49.31_AM"
                 alt="Cultural Sub Council performance"
                 className="h-full w-full rounded-[20px] object-cover transition-transform duration-1000 hover:scale-[1.03]"
               />

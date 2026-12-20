@@ -1,3 +1,4 @@
+
 import React from "react";
 import { motion } from "framer-motion";
 
@@ -13,7 +14,6 @@ const fadeUp = {
     opacity: 0,
     y: 35,
   },
-
   visible: {
     opacity: 1,
     y: 0,
@@ -29,7 +29,6 @@ const fadeLeft = {
     opacity: 0,
     x: -40,
   },
-
   visible: {
     opacity: 1,
     x: 0,
@@ -45,7 +44,6 @@ const fadeRight = {
     opacity: 0,
     x: 40,
   },
-
   visible: {
     opacity: 1,
     x: 0,
@@ -58,7 +56,6 @@ const fadeRight = {
 
 const stagger = {
   hidden: {},
-
   visible: {
     transition: {
       staggerChildren: 0.1,
@@ -71,7 +68,6 @@ const cardReveal = {
     opacity: 0,
     y: 25,
   },
-
   visible: {
     opacity: 1,
     y: 0,
@@ -94,20 +90,11 @@ function ClubImage({
 }) {
   const [error, setError] = React.useState(false);
 
-  if (!src || src === "#") {
-    return (
-      <div
-        className={`flex items-center justify-center bg-[#4A1220] ${className}`}
-        {...props}
-      >
-        <span className="px-4 text-center text-[9px] uppercase tracking-[0.2em] text-[#D8C7AA]">
-          Image unavailable
-        </span>
-      </div>
-    );
-  }
+  React.useEffect(() => {
+    setError(false);
+  }, [src]);
 
-  if (error) {
+  if (!src || src === "#" || error) {
     return (
       <div
         className={`flex items-center justify-center bg-[#4A1220] ${className}`}
@@ -154,9 +141,17 @@ export default function ClubPage({ club }) {
     );
   }
 
-  const activities = club.activities || [];
-  const achievements = club.achievements || [];
-  const faculty = club.faculty || [];
+  const activities = Array.isArray(club.activities)
+    ? club.activities
+    : [];
+
+  const achievements = Array.isArray(club.achievements)
+    ? club.achievements
+    : [];
+
+  const faculty = Array.isArray(club.faculty)
+    ? club.faculty
+    : [];
 
   const aboutParagraphs = Array.isArray(club.about)
     ? club.about
@@ -175,12 +170,6 @@ export default function ClubPage({ club }) {
     club.tagline ||
     club.description ||
     "A space where creativity, expression and talent come together.";
-
-  // ==========================================================
-  // IMPORTANT
-  // Dance + Music currently don't have aboutImage.
-  // Use heroImage as fallback so the About image never disappears.
-  // ==========================================================
 
   const aboutImage =
     club.aboutImage ||
@@ -202,8 +191,6 @@ export default function ClubPage({ club }) {
 
       <section className="relative min-h-screen overflow-hidden">
 
-        {/* HERO IMAGE */}
-
         <ClubImage
           src={club.heroImage || club.image}
           alt={title}
@@ -217,11 +204,7 @@ export default function ClubPage({ club }) {
           "
         />
 
-        {/* SOFT OVERLAY */}
-
         <div className="absolute inset-0 bg-[#2B0A12]/35" />
-
-        {/* CINEMATIC LEFT GRADIENT */}
 
         <div
           className="
@@ -233,8 +216,6 @@ export default function ClubPage({ club }) {
             to-transparent
           "
         />
-
-        {/* BOTTOM TRANSITION */}
 
         <div
           className="
@@ -249,8 +230,6 @@ export default function ClubPage({ club }) {
           "
         />
 
-        {/* GOLD AMBIENT GLOW */}
-
         <div
           className="
             pointer-events-none
@@ -264,8 +243,6 @@ export default function ClubPage({ club }) {
             blur-[120px]
           "
         />
-
-        {/* HERO CONTENT */}
 
         <div
           className="
@@ -294,8 +271,6 @@ export default function ClubPage({ club }) {
             className="max-w-5xl"
           >
 
-            {/* EYEBROW */}
-
             <motion.div
               variants={fadeUp}
               className="mb-6 flex items-center gap-4"
@@ -306,8 +281,6 @@ export default function ClubPage({ club }) {
                 Cultural Sub-Council / Clubs
               </span>
             </motion.div>
-
-            {/* TITLE */}
 
             <motion.h1
               variants={fadeUp}
@@ -324,15 +297,12 @@ export default function ClubPage({ club }) {
               {accentTitle && (
                 <>
                   <br />
-
                   <span className="text-[#C6A15B]">
                     {accentTitle}
                   </span>
                 </>
               )}
             </motion.h1>
-
-            {/* TAGLINE */}
 
             <motion.p
               variants={fadeUp}
@@ -348,8 +318,6 @@ export default function ClubPage({ club }) {
             >
               {heroTagline}
             </motion.p>
-
-            {/* GOLD LINE */}
 
             <motion.div
               variants={fadeUp}
@@ -376,8 +344,6 @@ export default function ClubPage({ club }) {
           lg:py-28
         "
       >
-
-        {/* AMBIENT GLOWS */}
 
         <div
           className="
@@ -420,7 +386,7 @@ export default function ClubPage({ club }) {
             "
           >
 
-            {/* IMAGE */}
+            {/* ABOUT IMAGE */}
 
             <motion.div
               variants={fadeLeft}
@@ -451,8 +417,6 @@ export default function ClubPage({ club }) {
                   "
                 />
 
-                {/* CORNER DETAILS */}
-
                 <div
                   className="
                     absolute
@@ -479,8 +443,6 @@ export default function ClubPage({ club }) {
                   "
                 />
 
-                {/* IMAGE NUMBER */}
-
                 <div
                   className="
                     absolute
@@ -502,7 +464,7 @@ export default function ClubPage({ club }) {
               </div>
             </motion.div>
 
-            {/* CONTENT */}
+            {/* ABOUT CONTENT */}
 
             <motion.div
               variants={fadeRight}
@@ -576,8 +538,6 @@ export default function ClubPage({ club }) {
         "
       >
 
-        {/* GOLD GLOW */}
-
         <div
           className="
             pointer-events-none
@@ -596,13 +556,7 @@ export default function ClubPage({ club }) {
 
           {/* HEADER */}
 
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            className="mb-14"
-          >
+          <div className="mb-14">
 
             <span className="text-xs uppercase tracking-[0.3em] text-[#7A1B2F]">
               02 / What We Do
@@ -620,105 +574,154 @@ export default function ClubPage({ club }) {
               "
             >
               Create.
-
               <br />
-
               <span className="text-[#7A1B2F]">
                 Express.
               </span>
-
               <br />
-
               Inspire.
             </h2>
 
-          </motion.div>
+          </div>
 
           {/* ACTIVITY GRID */}
 
-          <motion.div
-            variants={stagger}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.15 }}
-            className="
-              grid
-              overflow-hidden
-              rounded-3xl
-              border
-              border-[#7A1B2F]/10
-              bg-[#7A1B2F]/10
-              md:grid-cols-2
-            "
-          >
+          {activities.length > 0 ? (
+            <div
+              className="
+                grid
+                grid-cols-1
+                gap-5
+                md:grid-cols-2
+              "
+            >
 
-            {activities.map((activity, index) => (
-              <motion.div
-                key={`${activity.number || index}-${activity.title}`}
-                variants={cardReveal}
-                whileHover={{
-                  backgroundColor: "rgba(245,239,208,0.85)",
-                }}
-                className="
-                  group
-                  relative
-                  min-h-[250px]
-                  bg-[#F5EFD0]/75
-                  p-7
-                  transition-colors
-                  duration-500
-                  sm:p-9
-                "
-              >
-
-                {/* NUMBER */}
-
-                <span className="text-xs tracking-[0.25em] text-[#7A1B2F]">
-                  {activity.number ||
-                    String(index + 1).padStart(2, "0")}
-                </span>
-
-                {/* TITLE */}
-
-                <h3
+              {activities.map((activity, index) => (
+                <article
+                  key={`${activity.number || index}-${activity.title || index}`}
                   className="
-                    mt-16
-                    text-2xl
-                    font-medium
-                    tracking-tight
-                    text-[#2B0A12]
-                    sm:text-3xl
+                    group
+                    relative
+                    isolate
+                    aspect-[16/10]
+                    overflow-hidden
+                    rounded-2xl
+                    bg-[#4A1220]
                   "
                 >
-                  {activity.title}
-                </h3>
 
-                {/* DESCRIPTION */}
+                  {/* BACKGROUND IMAGE */}
 
-                <p className="mt-4 max-w-md leading-relaxed text-[#5A3940]">
-                  {activity.description}
-                </p>
+                  <ClubImage
+                    src={activity.image}
+                    alt={activity.title || "Club activity"}
+                    className="
+                      absolute
+                      inset-0
+                      h-full
+                      w-full
+                      object-cover
+                      transition-transform
+                      duration-700
+                      group-hover:scale-105
+                    "
+                  />
 
-                {/* HOVER LINE */}
+                  {/* REDUCED OPACITY GRADIENT */}
 
-                <div
-                  className="
-                    absolute
-                    bottom-0
-                    left-0
-                    h-px
-                    w-0
-                    bg-[#C6A15B]
-                    transition-all
-                    duration-500
-                    group-hover:w-full
-                  "
-                />
+                  <div
+                    className="
+                      pointer-events-none
+                      absolute
+                      inset-0
+                      bg-gradient-to-t
+                      from-[#1D070D]/55
+                      via-[#1D070D]/10
+                      to-transparent
+                      transition-all
+                      duration-500
+                      group-hover:from-[#1D070D]/65
+                    "
+                  />
 
-              </motion.div>
-            ))}
+                  {/* ACTIVITY NUMBER */}
 
-          </motion.div>
+                  <span
+                    className="
+                      absolute
+                      left-7
+                      top-7
+                      z-10
+                      text-xs
+                      tracking-[0.25em]
+                      text-[#F7EBD0]
+                    "
+                  >
+                    {activity.number ||
+                      String(index + 1).padStart(2, "0")}
+                  </span>
+
+                  {/* TEXT ON IMAGE */}
+
+                  <div
+                    className="
+                      absolute
+                      inset-x-0
+                      bottom-0
+                      z-10
+                      p-7
+                      sm:p-9
+                    "
+                  >
+
+                    <h3
+                      className="
+                        text-2xl
+                        font-medium
+                        tracking-tight
+                        text-[#F7EBD0]
+                        sm:text-3xl
+                      "
+                    >
+                      {activity.title || "Club Activity"}
+                    </h3>
+
+                    <p
+                      className="
+                        mt-3
+                        max-w-lg
+                        text-sm
+                        leading-relaxed
+                        text-[#F7EBD0]/90
+                        sm:text-base
+                      "
+                    >
+                      {activity.description || ""}
+                    </p>
+
+                    <div
+                      className="
+                        mt-5
+                        h-px
+                        w-12
+                        bg-[#C6A15B]
+                        transition-all
+                        duration-500
+                        group-hover:w-24
+                      "
+                    />
+
+                  </div>
+
+                </article>
+              ))}
+
+            </div>
+          ) : (
+            <p className="py-10 text-[#5A3940]">
+              No activities have been added for this club yet.
+            </p>
+          )}
 
         </div>
       </section>
@@ -778,13 +781,9 @@ export default function ClubPage({ club }) {
                   "
                 >
                   Moments
-
                   <br />
-
                   that
-
                   <br />
-
                   <span className="text-[#7A1B2F]">
                     matter.
                   </span>
@@ -816,8 +815,6 @@ export default function ClubPage({ club }) {
 
                     <div className="flex gap-6 sm:gap-8">
 
-                      {/* NUMBER */}
-
                       <span
                         className="
                           pt-1
@@ -831,8 +828,6 @@ export default function ClubPage({ club }) {
                       </span>
 
                       <div className="flex-1">
-
-                        {/* TITLE + YEAR */}
 
                         <div
                           className="
@@ -867,16 +862,18 @@ export default function ClubPage({ club }) {
 
                         </div>
 
-                        <p
-                          className="
-                            mt-3
-                            max-w-xl
-                            leading-relaxed
-                            text-[#5A3940]
-                          "
-                        >
-                          {achievement.description}
-                        </p>
+                        {achievement.description && (
+                          <p
+                            className="
+                              mt-3
+                              max-w-xl
+                              leading-relaxed
+                              text-[#5A3940]
+                            "
+                          >
+                            {achievement.description}
+                          </p>
+                        )}
 
                       </div>
                     </div>
@@ -990,9 +987,7 @@ export default function ClubPage({ club }) {
                 "
               >
                 Guided by
-
                 <br />
-
                 <span className="text-[#7A1B2F]">
                   experience.
                 </span>
@@ -1002,165 +997,172 @@ export default function ClubPage({ club }) {
 
             {/* FACULTY CARDS */}
 
-           <motion.div
-  variants={stagger}
-  initial="hidden"
-  whileInView="visible"
-  viewport={{ once: true, amount: 0.1 }}
-  className="
-    flex
-    flex-wrap
-    justify-center
-    gap-5
-  "
->
-  {faculty.map((member, index) => (
-    <motion.article
-      key={`${member.name || "faculty"}-${index}`}
-      variants={cardReveal}
-      className="
-        group
-        relative
-        w-full
-        overflow-hidden
-        rounded-2xl
-        border
-        border-[#7A1B2F]/10
-        bg-[#F5EFD0]/75
-        p-5
-        sm:p-6
-        md:w-[calc(33.333%-14px)]
-      "
-    >
+            <motion.div
+              variants={stagger}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.1 }}
+              className="
+                flex
+                flex-wrap
+                justify-center
+                gap-5
+              "
+            >
 
-      {/* GOLD HOVER ACCENT */}
+              {faculty.map((member, index) => (
+                <motion.article
+                  key={`${member.name || "faculty"}-${index}`}
+                  variants={cardReveal}
+                  className="
+                    group
+                    relative
+                    w-full
+                    overflow-hidden
+                    rounded-2xl
+                    border
+                    border-[#7A1B2F]/10
+                    bg-[#F5EFD0]/75
+                    p-5
+                    sm:p-6
+                    md:w-[calc(33.333%-14px)]
+                  "
+                >
 
-      <div
-        className="
-          absolute
-          left-0
-          top-0
-          h-1
-          w-full
-          origin-left
-          scale-x-0
-          bg-[#C6A15B]
-          transition-transform
-          duration-500
-          group-hover:scale-x-100
-        "
-      />
+                  {/* GOLD HOVER ACCENT */}
 
-      {/* FACULTY TOP */}
+                  <div
+                    className="
+                      absolute
+                      left-0
+                      top-0
+                      h-1
+                      w-full
+                      origin-left
+                      scale-x-0
+                      bg-[#C6A15B]
+                      transition-transform
+                      duration-500
+                      group-hover:scale-x-100
+                    "
+                  />
 
-      <div className="flex items-center gap-4">
+                  {/* FACULTY TOP */}
 
-        {/* IMAGE */}
+                  <div className="flex items-center gap-4">
 
-        <div
-          className="
-            h-[72px]
-            w-[72px]
-            shrink-0
-            overflow-hidden
-            rounded-full
-            border
-            border-[#C6A15B]/50
-            p-1
-          "
-        >
-          <ClubImage
-            src={member.image}
-            alt={member.name}
-            className="
-              h-full
-              w-full
-              rounded-full
-              object-cover
-              grayscale
-              transition-all
-              duration-500
-              group-hover:grayscale-0
-            "
-          />
-        </div>
+                    {/* IMAGE */}
 
-        {/* NAME */}
+                    <div
+                      className="
+                        h-[72px]
+                        w-[72px]
+                        shrink-0
+                        overflow-hidden
+                        rounded-full
+                        border
+                        border-[#C6A15B]/50
+                        p-1
+                      "
+                    >
 
-        <div className="min-w-0">
+                      <ClubImage
+                        src={member.image}
+                        alt={member.name}
+                        className="
+                          h-full
+                          w-full
+                          rounded-full
+                          object-cover
+                          grayscale
+                          transition-all
+                          duration-500
+                          group-hover:grayscale-0
+                        "
+                      />
 
-          <h3
-            className="
-              text-sm
-              font-semibold
-              leading-tight
-              text-[#2B0A12]
-              sm:text-base
-            "
-          >
-            {member.name}
-          </h3>
+                    </div>
 
-          <p
-            className="
-              mt-1
-              text-[9px]
-              uppercase
-              leading-4
-              tracking-[0.14em]
-              text-[#7A1B2F]
-            "
-          >
-            {member.designation}
-          </p>
+                    {/* NAME */}
 
-        </div>
+                    <div className="min-w-0">
 
-      </div>
+                      <h3
+                        className="
+                          text-sm
+                          font-semibold
+                          leading-tight
+                          text-[#2B0A12]
+                          sm:text-base
+                        "
+                      >
+                        {member.name}
+                      </h3>
 
-      {/* MESSAGE */}
+                      <p
+                        className="
+                          mt-1
+                          text-[9px]
+                          uppercase
+                          leading-4
+                          tracking-[0.14em]
+                          text-[#7A1B2F]
+                        "
+                      >
+                        {member.designation}
+                      </p>
 
-      <p
-        className="
-          mt-5
-          border-t
-          border-[#7A1B2F]/10
-          pt-4
-          font-serif
-          text-sm
-          italic
-          leading-[1.6]
-          text-[#5A3940]
-        "
-      >
-        "{member.message}"
-      </p>
+                    </div>
 
-      {/* QUOTE MARK */}
+                  </div>
 
-      <span
-        className="
-          absolute
-          bottom-2
-          right-5
-          font-serif
-          text-5xl
-          leading-none
-          text-[#C6A15B]/20
-        "
-      >
-        ”
-      </span>
+                  {/* MESSAGE */}
 
-    </motion.article>
-  ))}
-</motion.div>
+                  {member.message && (
+                    <p
+                      className="
+                        mt-5
+                        border-t
+                        border-[#7A1B2F]/10
+                        pt-4
+                        font-serif
+                        text-sm
+                        italic
+                        leading-[1.6]
+                        text-[#5A3940]
+                      "
+                    >
+                      "{member.message}"
+                    </p>
+                  )}
+
+                  {/* QUOTE MARK */}
+
+                  {member.message && (
+                    <span
+                      className="
+                        absolute
+                        bottom-2
+                        right-5
+                        font-serif
+                        text-5xl
+                        leading-none
+                        text-[#C6A15B]/20
+                      "
+                    >
+                      ”
+                    </span>
+                  )}
+
+                </motion.article>
+              ))}
+
+            </motion.div>
 
           </div>
         </section>
       )}
 
-     
       {/* =====================================================
           FOOTER
       ===================================================== */}
