@@ -53,7 +53,7 @@ export const clubsData = {
         number: "03",
         title: "Workshops",
         image:
-          "https://res.cloudinary.com/ttlzk1ac/image/upload/v1791290714/vaibhav_sir.jpg",
+          "https://res.cloudinary.com/n42op3q5/image/upload/f_auto/q_auto/Gemini_Generated_Image_1.png",
         description:
           "Interactive sessions provide opportunities to learn, practice and explore different dance styles and techniques.",
       },
@@ -494,7 +494,7 @@ export const clubsData = {
         number: "01",
         title: "Photography",
         image:
-          "https://res.cloudinary.com/ttlzk1ac/image/upload/v1791290714/vaibhav_sir.jpg",
+          "https://res.cloudinary.com/n42op3q5/image/upload/f_auto/q_auto/IMG_1529.JPG.jpg",
         description:
           "Students explore photography through portraits, campus life, events, creative compositions and visual storytelling.",
       },
@@ -502,7 +502,7 @@ export const clubsData = {
         number: "02",
         title: "Event Coverage",
         image:
-          "https://res.cloudinary.com/ttlzk1ac/image/upload/v1791290714/vaibhav_sir.jpg",
+          "https://res.cloudinary.com/n42op3q5/image/upload/f_auto/q_auto/IMG_1369.JPG.jpg",
         description:
           "The club documents cultural programmes, celebrations and campus events through photography and digital media.",
       },
@@ -510,7 +510,7 @@ export const clubsData = {
         number: "03",
         title: "Design & Digital Media",
         image:
-          "https://res.cloudinary.com/ttlzk1ac/image/upload/v1791290714/vaibhav_sir.jpg",
+          "https://res.cloudinary.com/n42op3q5/image/upload/f_auto/q_auto/IMG_1141.JPG.jpg",
         description:
           "Students create posters, social media creatives, digital artwork and visual content using modern design tools.",
       },
@@ -518,7 +518,7 @@ export const clubsData = {
         number: "04",
         title: "Technology",
         image:
-          "https://res.cloudinary.com/ttlzk1ac/image/upload/v1791290714/vaibhav_sir.jpg",
+          "https://res.cloudinary.com/n42op3q5/image/upload/f_auto/q_auto/aaaa.png",
         description:
           "The club explores websites, digital experiences, creative technology and multimedia projects that bring ideas to life.",
       },

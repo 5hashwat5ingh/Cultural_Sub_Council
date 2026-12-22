@@ -28,7 +28,7 @@ const socialLinks = [
   },
   {
     name: "YouTube",
-    href: "https://youtube.com/@culturalsynodmmmut?si=alsnfZtmL9Qw_fl1",
+    href: "https://www.youtube.com/@csc_mmmut/videos",
     icon: FaYoutube,
   },
   {
@@ -217,7 +217,7 @@ export default function Footer() {
 
                 <div className="mt-3 flex w-full items-center gap-2">
                   <img
-                    src="https://res.cloudinary.com/ttlzk1ac/image/upload/v1791290714/vaibhav_sir.jpg"
+                    src="https://res.cloudinary.com/n42op3q5/image/upload/f_auto/q_auto/WhatsApp_Image_2026-12-21_at_11.05.54_PM.jpg"
                     alt="Vaibhav Singh"
                     className="
                       h-16 w-13 min-w-16 shrink-0

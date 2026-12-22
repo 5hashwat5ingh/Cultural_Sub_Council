@@ -40,7 +40,7 @@ export const eventsData = {
       stats: [
         ["2", "Days"],
         ["5", "Domains"],
-        ["2025", "Edition"],
+        ["400+", "Participants"],
         ["700+", "Footfalls"],
       ],
     },
@@ -205,7 +205,7 @@ export const eventsData = {
       stats: [
         ["3", "Days"],
         ["40+", "Competitions"],
-        ["2026", "Edition"],
+        ["1500+", "Participants"],
         ["4L+", "Prize Pool"],
       ],
     },
@@ -335,7 +335,7 @@ export const eventsData = {
       stats: [
         ["1", "Days"],
         ["35+", "Pillars"],
-        ["2025", "Edition"],
+        ["70+", "Participants"],
         ["50+", "Pièce de résistance"],
       ],
     },

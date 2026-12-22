@@ -257,6 +257,8 @@ export default function EventTemplate({ event }) {
 
            {/* RIGHT — STATS */}
 
+{/* RIGHT — STATS */}
+
 <motion.div
   initial="hidden"
   whileInView="visible"
@@ -267,11 +269,28 @@ export default function EventTemplate({ event }) {
   variants={stagger}
   className="grid grid-cols-2 gap-3 self-center"
 >
-  {event.about.stats.map(([value, label], index) => (
+  {(event.about.stats || []).map(([value, label], index) => (
     <motion.div
       key={`${label}-${index}`}
       variants={fadeUp}
-      className="group flex min-h-[145px] flex-col items-center justify-center border border-[#7A1B2F]/10 bg-[#DCD3A4]/30 p-5 text-center transition-all duration-500 hover:-translate-y-1 hover:border-[#C6A15B]/60 hover:bg-[#DCD3A4]/50"
+      className="
+        group
+        flex
+        min-h-[145px]
+        flex-col
+        items-center
+        justify-center
+        border
+        border-[#7A1B2F]/10
+        bg-[#DCD3A4]/30
+        p-5
+        text-center
+        transition-all
+        duration-500
+        hover:-translate-y-1
+        hover:border-[#C6A15B]/60
+        hover:bg-[#DCD3A4]/50
+      "
     >
       <span className="text-4xl font-semibold tracking-[-0.05em] text-[#2B0A12] sm:text-5xl">
         {value}

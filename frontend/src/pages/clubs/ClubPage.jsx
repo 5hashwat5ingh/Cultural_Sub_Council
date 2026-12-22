@@ -562,26 +562,6 @@ export default function ClubPage({ club }) {
               02 / What We Do
             </span>
 
-            <h2
-              className="
-                mt-6
-                text-4xl
-                font-medium
-                tracking-[-0.05em]
-                text-[#2B0A12]
-                sm:text-6xl
-                lg:text-7xl
-              "
-            >
-              Create.
-              <br />
-              <span className="text-[#7A1B2F]">
-                Express.
-              </span>
-              <br />
-              Inspire.
-            </h2>
-
           </div>
 
           {/* ACTIVITY GRID */}
@@ -627,7 +607,7 @@ export default function ClubPage({ club }) {
                     "
                   />
 
-                  {/* REDUCED OPACITY GRADIENT */}
+                  {/* GRADIENT OVERLAY */}
 
                   <div
                     className="
@@ -649,19 +629,23 @@ export default function ClubPage({ club }) {
                   <span
                     className="
                       absolute
-                      left-7
-                      top-7
+                      left-4
+                      top-4
                       z-10
-                      text-xs
-                      tracking-[0.25em]
+                      text-[10px]
+                      tracking-[0.2em]
                       text-[#F7EBD0]
+                      sm:left-7
+                      sm:top-7
+                      sm:text-xs
+                      sm:tracking-[0.25em]
                     "
                   >
                     {activity.number ||
                       String(index + 1).padStart(2, "0")}
                   </span>
 
-                  {/* TEXT ON IMAGE */}
+                  {/* TEXT ON IMAGE - MOBILE OPTIMIZED */}
 
                   <div
                     className="
@@ -669,18 +653,20 @@ export default function ClubPage({ club }) {
                       inset-x-0
                       bottom-0
                       z-10
-                      p-7
-                      sm:p-9
+                      p-4
+                      sm:p-7
+                      md:p-9
                     "
                   >
 
                     <h3
                       className="
-                        text-2xl
+                        text-lg
                         font-medium
                         tracking-tight
                         text-[#F7EBD0]
-                        sm:text-3xl
+                        sm:text-2xl
+                        md:text-3xl
                       "
                     >
                       {activity.title || "Club Activity"}
@@ -688,12 +674,15 @@ export default function ClubPage({ club }) {
 
                     <p
                       className="
-                        mt-3
+                        mt-1.5
                         max-w-lg
-                        text-sm
-                        leading-relaxed
+                        text-[11px]
+                        leading-[1.5]
                         text-[#F7EBD0]/90
-                        sm:text-base
+                        sm:mt-3
+                        sm:text-sm
+                        sm:leading-relaxed
+                        md:text-base
                       "
                     >
                       {activity.description || ""}
@@ -701,13 +690,16 @@ export default function ClubPage({ club }) {
 
                     <div
                       className="
-                        mt-5
+                        mt-3
                         h-px
-                        w-12
+                        w-8
                         bg-[#C6A15B]
                         transition-all
                         duration-500
-                        group-hover:w-24
+                        group-hover:w-20
+                        sm:mt-5
+                        sm:w-12
+                        sm:group-hover:w-24
                       "
                     />
 

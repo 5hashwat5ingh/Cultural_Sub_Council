@@ -476,25 +476,7 @@ export default function FacultyMessages() {
           </div>
 
           {/* HEADING */}
-          <h2
-            className="
-              max-w-[800px]
-              text-[clamp(2.8rem,8vw,4rem)]
-              font-medium
-              leading-[0.95]
-              tracking-[-0.05em]
-              text-[#241018]
-              sm:text-6xl
-              md:text-[4.5rem]
-              xl:text-7xl
-            "
-          >
-            Voices Behind
-            <br />
-            <span className="text-[#7A1B2F]">
-              The Vision.
-            </span>
-          </h2>
+         
         </motion.div>
 
         {/* ===================================================
